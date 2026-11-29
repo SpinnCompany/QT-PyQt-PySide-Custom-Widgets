@@ -1015,6 +1015,34 @@ except Exception as e:
     logException(e, message="Error registering QCustomCalendar")
 
 
+from Custom_Widgets.QCustomDock import QCustomDock
+
+# Registering QCustomDock with error handling
+try:
+    logInfo("Registering QCustomDock")
+    QtDesigner.QPyDesignerCustomWidgetCollection.registerCustomWidget(
+        QCustomDock, module=QCustomDock.WIDGET_MODULE,
+        tool_tip=QCustomDock.WIDGET_TOOLTIP,
+        xml=QCustomDock.WIDGET_DOM_XML,
+        group="Containers")
+except Exception as e:
+    logException(e, message="Error registering QCustomDock")
+
+
+from Custom_Widgets.QCustomPdfViewer import QCustomPdfViewer
+
+# Registering QCustomPdfViewer with error handling
+try:
+    logInfo("Registering QCustomPdfViewer")
+    QtDesigner.QPyDesignerCustomWidgetCollection.registerCustomWidget(
+        QCustomPdfViewer, module=QCustomPdfViewer.WIDGET_MODULE,
+        tool_tip=QCustomPdfViewer.WIDGET_TOOLTIP,
+        xml=QCustomPdfViewer.WIDGET_DOM_XML,
+        group="Display Widgets")
+except Exception as e:
+    logException(e, message="Error registering QCustomPdfViewer")
+
+
 from Custom_Widgets.QCustomCompassDial import QCustomCompassDial
 
 # Registering QCustomCompassDial with error handling
