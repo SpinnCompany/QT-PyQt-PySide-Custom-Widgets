@@ -917,6 +917,104 @@ except Exception as e:
     logException(e, message="Error registering QCustomModal")
 
 
+from Custom_Widgets.QCustomLoadingOverlay import QCustomLoadingOverlay
+
+# Registering QCustomLoadingOverlay with error handling
+try:
+    logInfo("Registering QCustomLoadingOverlay")
+    QtDesigner.QPyDesignerCustomWidgetCollection.registerCustomWidget(
+        QCustomLoadingOverlay, module=QCustomLoadingOverlay.WIDGET_MODULE,
+        tool_tip=QCustomLoadingOverlay.WIDGET_TOOLTIP,
+        xml=QCustomLoadingOverlay.WIDGET_DOM_XML,
+        group="Progressbars")
+except Exception as e:
+    logException(e, message="Error registering QCustomLoadingOverlay")
+
+
+from Custom_Widgets.QCustomNotificationCenter import QCustomNotificationCenter
+
+# Registering QCustomNotificationCenter with error handling
+try:
+    logInfo("Registering QCustomNotificationCenter")
+    QtDesigner.QPyDesignerCustomWidgetCollection.registerCustomWidget(
+        QCustomNotificationCenter, module=QCustomNotificationCenter.WIDGET_MODULE,
+        tool_tip=QCustomNotificationCenter.WIDGET_TOOLTIP,
+        xml=QCustomNotificationCenter.WIDGET_DOM_XML,
+        group="Display Widgets")
+except Exception as e:
+    logException(e, message="Error registering QCustomNotificationCenter")
+
+
+from Custom_Widgets.QCustomOnboarding import QCustomOnboarding
+
+# Registering QCustomOnboarding with error handling
+try:
+    logInfo("Registering QCustomOnboarding")
+    QtDesigner.QPyDesignerCustomWidgetCollection.registerCustomWidget(
+        QCustomOnboarding, module=QCustomOnboarding.WIDGET_MODULE,
+        tool_tip=QCustomOnboarding.WIDGET_TOOLTIP,
+        xml=QCustomOnboarding.WIDGET_DOM_XML,
+        group="Containers")
+except Exception as e:
+    logException(e, message="Error registering QCustomOnboarding")
+
+
+from Custom_Widgets.QCustomPropertyEditor import QCustomPropertyEditor
+
+# Registering QCustomPropertyEditor with error handling
+try:
+    logInfo("Registering QCustomPropertyEditor")
+    QtDesigner.QPyDesignerCustomWidgetCollection.registerCustomWidget(
+        QCustomPropertyEditor, module=QCustomPropertyEditor.WIDGET_MODULE,
+        tool_tip=QCustomPropertyEditor.WIDGET_TOOLTIP,
+        xml=QCustomPropertyEditor.WIDGET_DOM_XML,
+        group="Input Widgets")
+except Exception as e:
+    logException(e, message="Error registering QCustomPropertyEditor")
+
+
+from Custom_Widgets.QCustomFileExplorer import QCustomFileExplorer
+
+# Registering QCustomFileExplorer with error handling
+try:
+    logInfo("Registering QCustomFileExplorer")
+    QtDesigner.QPyDesignerCustomWidgetCollection.registerCustomWidget(
+        QCustomFileExplorer, module=QCustomFileExplorer.WIDGET_MODULE,
+        tool_tip=QCustomFileExplorer.WIDGET_TOOLTIP,
+        xml=QCustomFileExplorer.WIDGET_DOM_XML,
+        group="Containers")
+except Exception as e:
+    logException(e, message="Error registering QCustomFileExplorer")
+
+
+from Custom_Widgets.QCustomSearch import QCustomSearch
+
+# Registering QCustomSearch with error handling
+try:
+    logInfo("Registering QCustomSearch")
+    QtDesigner.QPyDesignerCustomWidgetCollection.registerCustomWidget(
+        QCustomSearch, module=QCustomSearch.WIDGET_MODULE,
+        tool_tip=QCustomSearch.WIDGET_TOOLTIP,
+        xml=QCustomSearch.WIDGET_DOM_XML,
+        group="Input Widgets")
+except Exception as e:
+    logException(e, message="Error registering QCustomSearch")
+
+
+from Custom_Widgets.QCustomCalendar import QCustomCalendar
+
+# Registering QCustomCalendar with error handling
+try:
+    logInfo("Registering QCustomCalendar")
+    QtDesigner.QPyDesignerCustomWidgetCollection.registerCustomWidget(
+        QCustomCalendar, module=QCustomCalendar.WIDGET_MODULE,
+        tool_tip=QCustomCalendar.WIDGET_TOOLTIP,
+        xml=QCustomCalendar.WIDGET_DOM_XML,
+        group="Input Widgets")
+except Exception as e:
+    logException(e, message="Error registering QCustomCalendar")
+
+
 from Custom_Widgets.QCustomCompassDial import QCustomCompassDial
 
 # Registering QCustomCompassDial with error handling
